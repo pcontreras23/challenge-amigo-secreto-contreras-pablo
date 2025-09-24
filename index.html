@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Secreto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎁 Amigo Secreto</h1>
+        <p class="subtitle">Agrega amigos y realiza un sorteo aleatorio</p>
+        
+        <div class="input-section">
+            <input type="text" id="friendName" placeholder="Ingresa el nombre de un amigo">
+            <button id="addBtn">Añadir</button>
+        </div>
+        
+        <div class="friends-list">
+            <h3>Lista de amigos (<span id="friendCount">0</span>)</h3>
+            <div id="friendsContainer">
+                <div class="empty-list">No hay amigos agregados aún</div>
+            </div>
+        </div>
+        
+        <div class="draw-section">
+            <button id="drawBtn" class="draw-btn">Sortear Amigo</button>
+            <div id="result" class="result">
+                <h3>¡El amigo secreto es...</h3>
+                <div class="winner" id="winnerName"></div>
+                <p>¡Felicidades! 🎉</p>
+                <button id="newDrawBtn" class="new-draw-btn">Nuevo Sorteo</button>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <p>Challenge-Amigo-Secreto_ContrerasPablo - Alura LATAM</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
